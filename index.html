@@ -3,22 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ScamRecovery USA provides information and support to people affected by financial scams.">
-<title>ScamRecovery USA | Clear Guidance After a Financial Scam</title>
+<title>ScamRecovery USA | Scam Support Services</title>
 
 <style>
 :root {
   --navy: #10243a;
-  --navy-light: #173c59;
-  --teal: #13a89e;
-  --teal-dark: #087d78;
-  --gold: #e7b64a;
-  --text: #243447;
-  --muted: #607286;
-  --pale: #f2f7fa;
+  --blue: #176b87;
+  --teal: #18a999;
+  --light: #f3f7fa;
   --white: #ffffff;
-  --border: #dce6ed;
-  --shadow: 0 16px 40px rgba(16,36,58,.09);
+  --text: #263746;
 }
 
 * {
@@ -32,709 +26,284 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.7;
+  font-family: Arial, sans-serif;
   color: var(--text);
-  background: var(--white);
+  background: var(--light);
+  line-height: 1.6;
 }
-
-.container {
-  width: 90%;
-  max-width: 1120px;
-  margin: auto;
-}
-
-a {
-  color: var(--teal-dark);
-}
-
-/* TOP BAR */
-
-.topbar {
-  background: #0b1b2b;
-  color: #d7e4ed;
-  padding: 9px 0;
-  text-align: center;
-  font-size: 13px;
-}
-
-/* HEADER */
 
 header {
-  background: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid var(--border);
-}
-
-.nav {
-  min-height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  text-decoration: none;
-  color: var(--navy);
-  font-weight: bold;
-  font-size: 19px;
-}
-
-.brand-icon {
-  width: 43px;
-  height: 43px;
-  border-radius: 13px;
-  background: var(--teal);
-  display: grid;
-  place-items: center;
+  background: var(--navy);
   color: white;
-  font-size: 25px;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
-.navlinks {
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #42d6c2;
+}
+
+nav {
   display: flex;
-  gap: 23px;
-  align-items: center;
+  gap: 15px;
   flex-wrap: wrap;
 }
 
-.navlinks a {
+nav a {
+  color: white;
   text-decoration: none;
-  color: #40556a;
-  font-weight: bold;
   font-size: 14px;
 }
 
-.navlinks a:hover {
-  color: var(--teal-dark);
+.language-select {
+  padding: 9px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(120deg, #10243a, #176b87);
+  color: white;
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 18px;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: auto;
+  font-size: 17px;
 }
 
 .button {
   display: inline-block;
   background: var(--teal);
   color: white;
-  padding: 13px 21px;
-  border-radius: 9px;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
-  border: none;
   cursor: pointer;
-  transition: .2s;
+  margin-top: 20px;
 }
 
 .button:hover {
-  background: var(--teal-dark);
-  transform: translateY(-2px);
+  background: #128b7d;
 }
-
-/* HERO */
-
-.hero {
-  background:
-    radial-gradient(circle at 85% 20%, #1c6074 0, transparent 30%),
-    linear-gradient(120deg, #0c2034, #143b58 60%, #0d555c);
-  color: white;
-  padding: 85px 0;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  align-items: center;
-  gap: 45px;
-}
-
-.eyebrow {
-  color: #9de8df;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.hero h1 {
-  font-size: clamp(36px, 5vw, 62px);
-  line-height: 1.12;
-  margin: 20px 0;
-  letter-spacing: -1px;
-}
-
-.hero p {
-  color: #d6e4ed;
-  font-size: 18px;
-  margin-bottom: 27px;
-  max-width: 620px;
-}
-
-.hero-card {
-  background: rgba(255,255,255,.09);
-  border: 1px solid rgba(255,255,255,.25);
-  border-radius: 25px;
-  padding: 30px;
-  box-shadow: 0 25px 65px rgba(0,0,0,.2);
-}
-
-.shield {
-  width: 85px;
-  height: 85px;
-  border-radius: 23px;
-  background: rgba(19,168,158,.2);
-  display: grid;
-  place-items: center;
-  font-size: 48px;
-  color: #8de6dc;
-  margin-bottom: 22px;
-}
-
-.hero-card h2 {
-  margin-bottom: 10px;
-}
-
-.hero-card p {
-  font-size: 15px;
-  margin: 0;
-}
-
-.hero-points {
-  margin-top: 22px;
-  display: grid;
-  gap: 12px;
-  color: #edf7f8;
-}
-
-/* TRUST STRIP */
-
-.trust-strip {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: var(--shadow);
-  margin-top: -25px;
-  position: relative;
-}
-
-.trust-item {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.trust-icon {
-  width: 43px;
-  height: 43px;
-  border-radius: 12px;
-  background: #e7f7f5;
-  color: var(--teal-dark);
-  display: grid;
-  place-items: center;
-  font-size: 22px;
-  flex-shrink: 0;
-}
-
-.trust-item strong {
-  display: block;
-  color: var(--navy);
-}
-
-.trust-item small {
-  color: var(--muted);
-}
-
-/* SECTIONS */
 
 section {
-  padding: 75px 0;
+  padding: 65px 7%;
 }
 
-.soft {
-  background: var(--pale);
-}
-
-.section-heading {
+.section-title {
   text-align: center;
-  max-width: 700px;
-  margin: 0 auto 40px;
-}
-
-.kicker {
-  color: var(--teal-dark);
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  font-size: 13px;
-}
-
-.section-heading h2 {
   color: var(--navy);
-  font-size: 35px;
-  line-height: 1.2;
-  margin: 12px 0;
+  font-size: 30px;
+  margin-bottom: 15px;
 }
 
-.section-heading p {
-  color: var(--muted);
+.section-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 35px;
 }
 
-/* ABOUT */
+.about-box {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #0000000d;
+}
 
-.about-grid {
+.services {
+  background: #eaf2f6;
+}
+
+.service-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: center;
-}
-
-.about-panel {
-  background: linear-gradient(145deg, #e8f7f5, #f4f8fb);
-  border: 1px solid #d6eeea;
-  border-radius: 22px;
-  padding: 35px;
-}
-
-.about-panel .symbol {
-  font-size: 42px;
-  color: var(--teal-dark);
-}
-
-.about-panel h3 {
-  color: var(--navy);
-  margin: 12px 0;
-  font-size: 23px;
-}
-
-.about-panel p,
-.about-copy p {
-  color: var(--muted);
-  margin-top: 12px;
-}
-
-.about-copy h2 {
-  color: var(--navy);
-  font-size: 32px;
-  line-height: 1.25;
-  margin-top: 10px;
-}
-
-.about-list {
-  list-style: none;
-  margin-top: 22px;
-}
-
-.about-list li {
-  margin: 12px 0;
-}
-
-.about-list b {
-  color: var(--teal-dark);
-  margin-right: 8px;
-}
-
-/* SERVICES */
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 19px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
 }
 
 .service-card {
   background: white;
-  border: 1px solid var(--border);
-  border-radius: 17px;
   padding: 25px;
-  transition: .2s;
-}
-
-.service-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow);
-  border-color: #a9dcd6;
-}
-
-.service-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 13px;
-  background: #e8f7f5;
-  color: var(--teal-dark);
-  display: grid;
-  place-items: center;
-  font-size: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px #0000000c;
 }
 
 .service-card h3 {
   color: var(--navy);
-  margin: 17px 0 8px;
-  font-size: 18px;
-}
-
-.service-card p {
-  color: var(--muted);
-  font-size: 14px;
-  margin-bottom: 15px;
+  margin-bottom: 12px;
 }
 
 .price {
-  font-size: 26px;
+  color: var(--blue);
+  font-size: 25px;
   font-weight: bold;
-  color: var(--teal-dark);
+  margin: 15px 0;
 }
 
-.note {
-  text-align: center;
-  color: var(--muted);
-  font-size: 14px;
-  margin-top: 25px;
+.service-card .button {
+  margin-top: 10px;
+  width: 100%;
 }
-
-/* PROCESS */
 
 .steps {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 17px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
 }
 
 .step {
   background: white;
-  border: 1px solid var(--border);
-  border-radius: 15px;
-  padding: 23px;
-}
-
-.step-number {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-  background: var(--navy);
-  color: white;
-  display: grid;
-  place-items: center;
-  font-weight: bold;
-  margin-bottom: 15px;
+  padding: 22px;
+  border-radius: 10px;
+  border-top: 4px solid var(--teal);
 }
 
 .step h3 {
   color: var(--navy);
-  font-size: 17px;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
-.step p {
-  color: var(--muted);
-  font-size: 14px;
+.form-section {
+  background: #eaf2f6;
 }
 
-/* ENQUIRY FORM */
-
-.enquiry-grid {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 30px;
-  align-items: start;
-}
-
-.enquiry-aside {
-  background: var(--navy);
-  color: white;
-  border-radius: 20px;
-  padding: 30px;
-}
-
-.enquiry-aside h2 {
-  font-size: 29px;
-  line-height: 1.25;
-  margin: 15px 0;
-}
-
-.enquiry-aside p,
-.enquiry-aside li {
-  color: #d0e0e9;
-  margin-bottom: 12px;
-}
-
-.enquiry-aside ul {
-  padding-left: 20px;
-  margin-top: 18px;
-}
-
-.form-card {
+.form-container {
   background: white;
-  border: 1px solid var(--border);
-  border-radius: 20px;
+  max-width: 700px;
+  margin: auto;
   padding: 30px;
-  box-shadow: var(--shadow);
-}
-
-.form-card h3 {
-  color: var(--navy);
-  font-size: 24px;
-}
-
-.form-card > p {
-  color: var(--muted);
-  margin: 5px 0 18px;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-}
-
-.field {
-  margin-bottom: 8px;
-}
-
-.field.full {
-  grid-column: 1 / -1;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #0000000d;
 }
 
 label {
   display: block;
   font-weight: bold;
-  font-size: 14px;
-  margin-bottom: 6px;
-  color: #34495d;
+  margin: 15px 0 6px;
 }
 
 input, select, textarea {
   width: 100%;
   padding: 13px;
-  border: 1px solid #cfdae3;
-  border-radius: 9px;
-  font: inherit;
-  color: var(--text);
-  background: white;
-}
-
-input:focus, select:focus, textarea:focus {
-  outline: 2px solid #13a89e40;
-  border-color: var(--teal);
+  border: 1px solid #ccd6df;
+  border-radius: 6px;
+  font-size: 15px;
 }
 
 textarea {
-  min-height: 125px;
+  min-height: 120px;
   resize: vertical;
 }
 
 .security-note {
-  background: #fff8e7;
-  border: 1px solid #f2dfaa;
-  border-radius: 10px;
-  padding: 14px;
-  color: #65542d;
+  background: #fff6df;
+  padding: 13px;
+  border-left: 4px solid #e6a700;
+  margin-top: 18px;
   font-size: 13px;
-  margin: 18px 0;
 }
 
-.form-card button {
+.submit-button {
   width: 100%;
-  font-size: 16px;
+  background: var(--teal);
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 7px;
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 22px;
+  cursor: pointer;
 }
 
-/* SERVICE COMMITMENT */
+.submit-button:hover {
+  background: #128b7d;
+}
 
 .guarantee {
-  background: linear-gradient(120deg, #e8f7f5, #f2f7fa);
-  border: 1px solid #d8ece9;
-  border-radius: 20px;
-  padding: 30px;
-}
-
-.guarantee h2 {
-  color: var(--navy);
-  margin-bottom: 10px;
-}
-
-.guarantee p {
-  color: var(--muted);
-}
-
-/* CONTACT */
-
-.contact-email {
-  text-align: center;
-  margin-bottom: 25px;
-  color: var(--muted);
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-}
-
-.contact-card {
   background: white;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
+  text-align: center;
 }
 
-.contact-card h3 {
-  color: var(--navy);
-  margin-bottom: 7px;
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  max-width: 850px;
+  margin: auto;
 }
 
-.contact-card p {
-  color: var(--muted);
-  font-size: 14px;
-  margin-bottom: 9px;
-  overflow-wrap: anywhere;
+.support-card {
+  background: white;
+  padding: 22px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0000000c;
 }
 
-.contact-card a {
-  text-decoration: none;
+.support-card a {
+  color: var(--blue);
   font-weight: bold;
-  font-size: 14px;
+  text-decoration: none;
 }
-
-/* FOOTER */
 
 footer {
-  background: #0b1b2b;
-  color: #d0dce5;
-  padding: 48px 0 22px;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: 35px;
-}
-
-.footer-brand {
+  background: var(--navy);
   color: white;
-  font-size: 21px;
-  font-weight: bold;
+  text-align: center;
+  padding: 30px 15px;
 }
 
-.footer-copy {
-  color: #aebdca;
-  margin-top: 12px;
-  font-size: 14px;
+footer a {
+  color: #42d6c2;
+  margin: 0 8px;
 }
 
-.footer-title {
-  color: white;
-  font-weight: bold;
-  margin-bottom: 12px;
+footer p {
+  margin: 8px 0;
 }
 
-.footer-links {
-  display: grid;
-  gap: 9px;
-}
-
-.footer-links a {
-  color: #c3d2dc;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.footer-links a:hover {
-  color: #8de6dc;
-}
-
-.disclaimer {
-  color: #9eafbd;
-  font-size: 13px;
-  margin-top: 15px;
-}
-
-.copyright {
-  border-top: 1px solid #ffffff20;
-  margin-top: 30px;
-  padding-top: 18px;
-  color: #91a4b3;
-  font-size: 13px;
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width: 850px) {
-  .hero-grid,
-  .about-grid,
-  .enquiry-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .services-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .steps {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .contact-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .trust-strip {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media(max-width: 600px) {
-  .nav {
+@media(max-width: 650px) {
+  header {
     justify-content: center;
-    padding: 12px 0;
+    text-align: center;
   }
 
-  .navlinks {
+  nav {
     justify-content: center;
-    gap: 12px;
-  }
-
-  .navlinks a {
-    font-size: 12px;
-  }
-
-  .hero {
-    padding: 60px 0;
-  }
-
-  .hero h1 {
-    font-size: 39px;
-  }
-
-  .services-grid,
-  .steps,
-  .contact-grid,
-  .form-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .field.full {
-    grid-column: auto;
   }
 
   section {
-    padding: 55px 0;
+    padding: 45px 5%;
   }
 
-  .section-heading h2 {
-    font-size: 29px;
+  .hero {
+    padding: 65px 5%;
   }
 
-  .form-card {
+  .form-container {
     padding: 20px;
   }
 }
@@ -743,360 +312,336 @@ footer {
 
 <body>
 
-<div class="topbar">
-  Clear information • Transparent service fees • Informed decisions
-</div>
-
 <header>
-  <div class="container nav">
+  <div class="logo">ScamRecovery <span>USA</span></div>
 
-    <a class="brand" href="#">
-      <span class="brand-icon">◆</span>
-      ScamRecovery USA
-    </a>
+  <nav>
+    <a href="#about" data-en="About" data-es="Nosotros">About</a>
+    <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+    <a href="#how" data-en="How It Works" data-es="Cómo funciona">How It Works</a>
+    <a href="#case-form" data-en="Submit a Case" data-es="Enviar un caso">Submit a Case</a>
+    <a href="#support" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
 
-    <nav class="navlinks">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#process">How It Works</a>
-      <a href="#enquiry">Enquiry</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <a href="#enquiry" class="button">Get in Touch</a>
-
-  </div>
+  <select class="language-select" id="languageSelector"
+          aria-label="Select language">
+    <option value="en">🇺🇸 English</option>
+    <option value="es">🇪🇸 Español</option>
+  </select>
 </header>
 
-<main>
+<div class="hero">
+  <h1 data-en="Guidance and Support After a Financial Scam"
+      data-es="Orientación y apoyo después de una estafa financiera">
+    Guidance and Support After a Financial Scam
+  </h1>
 
-<!-- HERO SECTION -->
+  <p data-en="We help people understand their circumstances, organize relevant information and explore possible reporting and recovery options."
+     data-es="Ayudamos a las personas a comprender su situación, organizar información relevante y explorar posibles opciones de denuncia y recuperación.">
+    We help people understand their circumstances, organize relevant
+    information and explore possible reporting and recovery options.
+  </p>
 
-<section class="hero">
-  <div class="container hero-grid">
-
-    <div>
-      <span class="eyebrow">SCAMRECOVERY USA</span>
-
-      <h1>Clear Guidance After a Financial Scam.</h1>
-
-      <p>
-        Experiencing a financial scam can be overwhelming.
-        We provide information and support to help you understand
-        your situation, organize relevant details and explore
-        possible reporting and recovery options.
-      </p>
-
-      <a href="#enquiry" class="button">Submit an Enquiry →</a>
-    </div>
-
-    <div class="hero-card">
-
-      <div class="shield">♢</div>
-
-      <h2>Support Built Around Clarity</h2>
-
-      <p>
-        Understand the service being offered, the fee involved
-        and the next steps before you decide.
-      </p>
-
-      <div class="hero-points">
-        <div>✓ Clear service descriptions</div>
-        <div>✓ Upfront fee information</div>
-        <div>✓ You choose whether to proceed</div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- TRUST SECTION -->
-
-<div class="container trust-strip">
-
-  <div class="trust-item">
-    <span class="trust-icon">◎</span>
-    <div>
-      <strong>Clear Information</strong>
-      <small>Understand the support available</small>
-    </div>
-  </div>
-
-  <div class="trust-item">
-    <span class="trust-icon">◇</span>
-    <div>
-      <strong>Transparent Fees</strong>
-      <small>Review costs before agreeing</small>
-    </div>
-  </div>
-
-  <div class="trust-item">
-    <span class="trust-icon">✓</span>
-    <div>
-      <strong>Informed Decisions</strong>
-      <small>No obligation to purchase a service</small>
-    </div>
-  </div>
-
+  <a href="#case-form" class="button"
+     data-en="Submit a Case Request"
+     data-es="Enviar una solicitud">
+    Submit a Case Request
+  </a>
 </div>
 
-<!-- ABOUT SECTION -->
-
 <section id="about">
-  <div class="container about-grid">
+  <h2 class="section-title" data-en="About Us" data-es="Sobre nosotros">About Us</h2>
 
-    <div class="about-panel">
-      <div class="symbol">◈</div>
-
-      <h3>Practical Support. Clear Expectations.</h3>
-
-      <p>
-        We focus on helping people understand their circumstances,
-        organize relevant information and identify possible
-        reporting or recovery routes to explore.
-      </p>
-    </div>
-
-    <div class="about-copy">
-
-      <span class="kicker">About ScamRecovery USA</span>
-
-      <h2>A Thoughtful Place to Start After a Difficult Experience.</h2>
-
-      <p>
-        ScamRecovery USA provides information and support to people
-        who have experienced financial scams. We help clients
-        understand their circumstances, organize relevant
-        information and explore possible reporting and recovery options.
-      </p>
-
-      <p>
-        Any support offered, its scope, price and expected delivery
-        will be explained before the customer decides whether to proceed.
-      </p>
-
-      <ul class="about-list">
-        <li><b>✓</b> We explain the service before you make a decision.</li>
-        <li><b>✓</b> You can review the terms and fees before proceeding.</li>
-        <li><b>✓</b> We do not need your account passwords or security codes.</li>
-      </ul>
-
-    </div>
-
-  </div>
-</section>
-
-<!-- SERVICES SECTION -->
-
-<section id="services" class="soft">
-
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="kicker">How We Can Help</span>
-      <h2>Services and Support Options</h2>
-      <p>
-        Choose the type of information or assistance that best
-        fits your situation. The exact scope of each service
-        will be confirmed before purchase.
-      </p>
-    </div>
-
-    <div class="services-grid">
-
-      <div class="service-card">
-        <div class="service-icon">☏</div>
-        <h3>Initial Consultation</h3>
-        <p>
-          Initial discussion to understand the situation
-          and possible next steps.
-        </p>
-        <div class="price">$25</div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">⌕</div>
-        <h3>Scam Case Review</h3>
-        <p>
-          Review and organization of information supplied.
-        </p>
-        <div class="price">$100</div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">▤</div>
-        <h3>Report Preparation Guidance</h3>
-        <p>
-          Guidance on organizing information for a report.
-        </p>
-        <div class="price">$50</div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">↗</div>
-        <h3>Recovery Options Guidance</h3>
-        <p>
-          Information about possible reporting and recovery routes.
-        </p>
-        <div class="price">$75</div>
-      </div>
-
-      <div class="service-card">
-        <div class="service-icon">✧</div>
-        <h3>Combined Support Package</h3>
-        <p>
-          Combined support with scope confirmed before purchase.
-        </p>
-        <div class="price">$200</div>
-      </div>
-
-    </div>
-
-    <p class="note">
-      Fees are for the stated support services. No service can
-      guarantee that lost funds will be recovered or that a bank,
-      platform, authority or other third party will take a particular action.
+  <div class="about-box">
+    <p data-en="ScamRecovery USA provides information and support to people who have experienced financial scams. We help clients understand their circumstances, organize relevant information and explore possible reporting and recovery options."
+       data-es="ScamRecovery USA ofrece información y apoyo a personas que han sufrido estafas financieras. Ayudamos a nuestros clientes a comprender sus circunstancias, organizar información relevante y explorar posibles opciones de denuncia y recuperación.">
+      ScamRecovery USA provides information and support to people who have
+      experienced financial scams. We help clients understand their
+      circumstances, organize relevant information and explore possible
+      reporting and recovery options.
     </p>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <h2 class="section-title" data-en="Our Services" data-es="Nuestros servicios">Our Services</h2>
+
+  <p class="section-intro"
+     data-en="Choose the service you would like to enquire about."
+     data-es="Elija el servicio sobre el que desea consultar.">
+    Choose the service you would like to enquire about.
+  </p>
+
+  <div class="service-grid">
+
+    <div class="service-card">
+      <h3 data-en="Initial Consultation" data-es="Consulta inicial">Initial Consultation</h3>
+      <p data-en="An introductory discussion about your situation."
+         data-es="Una conversación inicial sobre su situación.">
+        An introductory discussion about your situation.
+      </p>
+      <div class="price">$25</div>
+      <button class="button request-service" data-service="Initial Consultation"
+              data-en="Request This Service" data-es="Solicitar este servicio">
+        Request This Service
+      </button>
+    </div>
+
+    <div class="service-card">
+      <h3 data-en="Scam Case Review" data-es="Revisión del caso">Scam Case Review</h3>
+      <p data-en="Review and organization of information about your case."
+         data-es="Revisión y organización de la información de su caso.">
+        Review and organization of information about your case.
+      </p>
+      <div class="price">$100</div>
+      <button class="button request-service" data-service="Scam Case Review"
+              data-en="Request This Service" data-es="Solicitar este servicio">
+        Request This Service
+      </button>
+    </div>
+
+    <div class="service-card">
+      <h3 data-en="Report Preparation Guidance" data-es="Orientación para preparar informes">Report Preparation Guidance</h3>
+      <p data-en="Guidance on organizing information for a report."
+         data-es="Orientación para organizar la información de un informe.">
+        Guidance on organizing information for a report.
+      </p>
+      <div class="price">$50</div>
+      <button class="button request-service" data-service="Report Preparation Guidance"
+              data-en="Request This Service" data-es="Solicitar este servicio">
+        Request This Service
+      </button>
+    </div>
+
+    <div class="service-card">
+      <h3 data-en="Recovery Options Guidance" data-es="Orientación sobre opciones de recuperación">Recovery Options Guidance</h3>
+      <p data-en="Information about possible reporting and recovery routes."
+         data-es="Información sobre posibles vías de denuncia y recuperación.">
+        Information about possible reporting and recovery routes.
+      </p>
+      <div class="price">$75</div>
+      <button class="button request-service" data-service="Recovery Options Guidance"
+              data-en="Request This Service" data-es="Solicitar este servicio">
+        Request This Service
+      </button>
+    </div>
+
+    <div class="service-card">
+      <h3 data-en="Combined Support Package" data-es="Paquete de apoyo combinado">Combined Support Package</h3>
+      <p data-en="A combination of the listed guidance services."
+         data-es="Una combinación de los servicios de orientación indicados.">
+        A combination of the listed guidance services.
+      </p>
+      <div class="price">$200</div>
+      <button class="button request-service" data-service="Combined Support Package"
+              data-en="Request This Service" data-es="Solicitar este servicio">
+        Request This Service
+      </button>
+    </div>
 
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
+<section id="how">
+  <h2 class="section-title" data-en="How It Works" data-es="Cómo funciona">How It Works</h2>
 
-<section id="process">
-
-  <div class="container">
-
-    <div class="section-heading">
-      <span class="kicker">A Simple Process</span>
-      <h2>How It Works</h2>
-      <p>
-        You'll have the opportunity to review the details
-        before deciding whether to proceed.
+  <div class="steps">
+    <div class="step">
+      <h3 data-en="1. Submit an Enquiry" data-es="1. Envíe una consulta">1. Submit an Enquiry</h3>
+      <p data-en="Send us basic information about your situation."
+         data-es="Envíenos información básica sobre su situación.">
+        Send us basic information about your situation.
       </p>
     </div>
 
-    <div class="steps">
+    <div class="step">
+      <h3 data-en="2. Case Review" data-es="2. Revisión del caso">2. Case Review</h3>
+      <p data-en="We review the information you provide."
+         data-es="Revisamos la información que nos proporciona.">
+        We review the information you provide.
+      </p>
+    </div>
 
-      <div class="step">
-        <div class="step-number">01</div>
-        <h3>Submit an Enquiry</h3>
-        <p>
-          Tell us briefly what happened and how to contact you.
-        </p>
+    <div class="step">
+      <h3 data-en="3. Service Details" data-es="3. Detalles del servicio">3. Service Details</h3>
+      <p data-en="We explain the proposed service, fees and terms before you decide."
+         data-es="Explicamos el servicio propuesto, las tarifas y las condiciones antes de que decida.">
+        We explain the proposed service, fees and terms before you decide.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3 data-en="4. Service Delivery" data-es="4. Prestación del servicio">4. Service Delivery</h3>
+      <p data-en="If you agree, we provide the service described in the agreed terms."
+         data-es="Si está de acuerdo, prestamos el servicio descrito en las condiciones aceptadas.">
+        If you agree, we provide the service described in the agreed terms.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="case-form" class="form-section">
+  <h2 class="section-title"
+      data-en="Submit a Case Request"
+      data-es="Enviar una solicitud de caso">
+    Submit a Case Request
+  </h2>
+
+  <p class="section-intro"
+     data-en="Complete the form below. We will review your enquiry."
+     data-es="Complete el siguiente formulario. Revisaremos su consulta.">
+    Complete the form below. We will review your enquiry.
+  </p>
+
+  <div class="form-container">
+
+    <form action="https://formspree.io/f/xyewqpvj" method="POST">
+
+      <label for="name" data-en="Full Name" data-es="Nombre completo">Full Name</label>
+      <input type="text" id="name" name="Full Name" required>
+
+      <label for="email" data-en="Email Address" data-es="Correo electrónico">Email Address</label>
+      <input type="email" id="email" name="Email Address" required>
+
+      <label for="scam" data-en="Scam Type" data-es="Tipo de estafa">Scam Type</label>
+      <select id="scam" name="Scam Type" required>
+        <option value="" data-en="Select scam type" data-es="Seleccione el tipo de estafa">Select scam type</option>
+        <option value="Investment Scam">Investment Scam</option>
+        <option value="Romance Scam">Romance Scam</option>
+        <option value="Cryptocurrency Scam">Cryptocurrency Scam</option>
+        <option value="Online Shopping Scam">Online Shopping Scam</option>
+        <option value="Phishing or Identity Theft">Phishing or Identity Theft</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="amount" data-en="Estimated Amount Lost" data-es="Cantidad estimada perdida">Estimated Amount Lost</label>
+      <input type="text" id="amount" name="Estimated Amount Lost"
+             placeholder="Example: $2,000">
+
+      <label for="service" data-en="Service Requested" data-es="Servicio solicitado">Service Requested</label>
+      <select id="service" name="Service Requested" required>
+        <option value="" data-en="Select a service" data-es="Seleccione un servicio">Select a service</option>
+        <option value="Initial Consultation">Initial Consultation - $25</option>
+        <option value="Scam Case Review">Scam Case Review - $100</option>
+        <option value="Report Preparation Guidance">Report Preparation Guidance - $50</option>
+        <option value="Recovery Options Guidance">Recovery Options Guidance - $75</option>
+        <option value="Combined Support Package">Combined Support Package - $200</option>
+      </select>
+
+      <label for="description" data-en="Brief Description" data-es="Breve descripción">Brief Description</label>
+      <textarea id="description" name="Brief Description"
+                required></textarea>
+
+      <div class="security-note"
+           data-en="Security reminder: Never submit passwords, PINs, OTPs, cryptocurrency private keys, wallet recovery phrases or banking login details. We will never need these credentials."
+           data-es="Recordatorio de seguridad: Nunca envíe contraseñas, PIN, códigos OTP, claves privadas de criptomonedas, frases de recuperación de billeteras ni datos de acceso bancario. Nunca necesitaremos estas credenciales.">
+        Security reminder: Never submit passwords, PINs, OTPs,
+        cryptocurrency private keys, wallet recovery phrases or banking
+        login details. We will never need these credentials.
       </div>
 
-      <div class="step">
-        <div class="step-number">02</div>
-        <h3>Initial Review</h3>
-        <p>
-          We review the information you provide and assess
-          whether we can offer a relevant service.
-        </p>
-      </div>
+      <button type="submit" class="submit-button"
+              data-en="SUBMIT CASE REQUEST"
+              data-es="ENVIAR SOLICITUD DE CASO">
+        SUBMIT CASE REQUEST
+      </button>
 
-      <div class="step">
-        <div class="step-number">03</div>
-        <h3>Review the Terms</h3>
-        <p>
-          If we can assist, we explain the service, fee
-          and terms for you to consider.
-        </p>
-      </div>
+    </form>
+  </div>
+</section>
 
-      <div class="step">
-        <div class="step-number">04</div>
-        <h3>You Decide</h3>
-        <p>
-          Proceed only if you agree and have independently
-          verified the payment details.
-        </p>
-      </div>
+<section class="guarantee">
+  <h2 class="section-title"
+      data-en="Our Service Commitment"
+      data-es="Nuestro compromiso de servicio">
+    Our Service Commitment
+  </h2>
 
+  <p class="section-intro"
+     data-en="We guarantee professional delivery of the specific service purchased, in accordance with the agreed terms. This is a service delivery commitment, not a guarantee that lost money will be recovered."
+     data-es="Garantizamos la prestación profesional del servicio específico adquirido, de acuerdo con las condiciones aceptadas. Este compromiso se refiere a la prestación del servicio y no garantiza la recuperación del dinero perdido.">
+    We guarantee professional delivery of the specific service purchased,
+    in accordance with the agreed terms. This is a service delivery
+    commitment, not a guarantee that lost money will be recovered.
+  </p>
+</section>
+
+<section id="support">
+  <h2 class="section-title" data-en="Contact and Support" data-es="Contacto y asistencia">Contact and Support</h2>
+
+  <div class="support-grid">
+
+    <div class="support-card">
+      <h3>Telegram</h3>
+      <a href="https://t.me/Rodrigoscamrecoveryagent" target="_blank">Contact Us</a>
+    </div>
+
+    <div class="support-card">
+      <h3>WhatsApp</h3>
+      <a href="https://wa.me/message/2NAX6SEKT23NI1" target="_blank">Contact Us</a>
+    </div>
+
+    <div class="support-card">
+      <h3>Zangi</h3>
+      <p>1636256594</p>
+    </div>
+
+    <div class="support-card">
+      <h3>Signal</h3>
+      <a href="https://signal.me/#p/+13156141037" target="_blank">Contact Us</a>
+    </div>
+
+    <div class="support-card">
+      <h3>Email</h3>
+      <a href="mailto:scamrecoveryusa.suport@gmail.com">Send Email</a>
     </div>
 
   </div>
 </section>
 
-<!-- ENQUIRY FORM -->
+<footer>
+  <p><strong>ScamRecovery USA</strong></p>
+  <p>Private UTL Agency Sector.</p>
+  <p>
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="terms.html">Terms of Service</a>
+  </p>
+  <p>© 2026 ScamRecovery USA. All rights reserved.</p>
+</footer>
 
-<section id="enquiry" class="soft">
+<script>
+const languageSelector = document.getElementById("languageSelector");
 
-  <div class="container enquiry-grid">
+function changeLanguage(language) {
+  document.documentElement.lang = language;
 
-    <aside class="enquiry-aside">
+  document.querySelectorAll("[data-en][data-es]").forEach(element => {
+    element.textContent = element.getAttribute("data-" + language);
+  });
 
-      <span class="eyebrow">START HERE</span>
+  document.querySelectorAll("input[placeholder]").forEach(input => {
+    if (input.id === "amount") {
+      input.placeholder = language === "es"
+        ? "Ejemplo: $2,000"
+        : "Example: $2,000";
+    }
+  });
+}
 
-      <h2>Tell Us a Little About What Happened.</h2>
+languageSelector.addEventListener("change", function() {
+  changeLanguage(this.value);
+});
 
-      <p>
-        Use this form to send an initial enquiry.
-        Please share only the information needed
-        to describe the incident.
-      </p>
+document.querySelectorAll(".request-service").forEach(button => {
+  button.addEventListener("click", function() {
+    const service = this.getAttribute("data-service");
+    document.getElementById("service").value = service;
+    document.getElementById("case-form").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+</script>
 
-      <ul>
-        <li>Submitting an enquiry does not mean your case has been accepted.</li>
-        <li>Any service fee and terms will be explained before you decide.</li>
-        <li>Do not send account credentials or security codes.</li>
-      </ul>
-
-    </aside>
-
-    <div class="form-card">
-
-      <h3>Case Enquiry Form</h3>
-
-      <p>Fields marked as required must be completed.</p>
-
-      <form action="https://formspree.io/f/xyewqpvj" method="POST">
-
-        <div class="form-grid">
-
-          <div class="field">
-            <label for="fullname">Full Name *</label>
-            <input
-              id="fullname"
-              name="Full Name"
-              autocomplete="name"
-              required>
-          </div>
-
-          <div class="field">
-            <label for="email">Email Address *</label>
-            <input
-              id="email"
-              type="email"
-              name="Email Address"
-              autocomplete="email"
-              required>
-          </div>
-
-          <div class="field">
-            <label for="type">Scam Type *</label>
-
-            <select id="type" name="Scam Type" required>
-              <option value="">Select a scam type</option>
-              <option>Investment or trading scam</option>
-              <option>Romance scam</option>
-              <option>Impersonation scam</option>
-              <option>Online shopping scam</option>
-              <option>Cryptocurrency scam</option>
-              <option>Banking or payment scam</option>
-              <option>Other</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="amount">Estimated Amount Lost</label>
-            <input
-              id="amount"
-              name="Estimated Amount Lost"
-              placeholder="For example: USD 500">
-          </div>
-
-          <div class="field full">
-            <label for="desc
+</body>
+    </html>
